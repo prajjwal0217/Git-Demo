@@ -1,3 +1,3 @@
 hello from new branch
 
-this is sometime wired
+this is to fix conflict, new branch added
